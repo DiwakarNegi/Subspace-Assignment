@@ -1,0 +1,20 @@
+# Secrets — never commit
+.env
+
+# Internal tooling
+CLAUDE.md
+.claude/
+
+# Runtime output
+out/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+*.egg
